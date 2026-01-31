@@ -1,0 +1,53 @@
+:root {
+    --cafe-oscuro: #4b2e1e;
+    --cafe-claro: #f6f1e9;
+    --dorado: #e3d2b3;
+}
+
+body {
+    background-color: var(--cafe-claro);
+    font-family: 'Georgia', serif;
+}
+
+.navbar {
+    background-color: var(--cafe-oscuro) !important;
+}
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('../img/fondo.webp') center/cover no-repeat;
+}
+
+.cafe-card {
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cafe-card img {
+    height: 120px;
+    object-fit: cover;
+}
+
+.cafe-card h6 {
+    padding: 10px;
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--cafe-oscuro);
+}
+
+@media (min-width: 992px) {
+    .cafe-card img {
+        height: 180px;
+    }
+    .col-lg-2 {
+        width: 20%;
+    }
+    .hero {
+        height: 80vh;
+    }
+}
